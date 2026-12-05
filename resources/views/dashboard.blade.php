@@ -7,7 +7,7 @@
 {{-- Dashboard Header --}}
 <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
     <div>
-        <h2 class="fw-bold mb-1">Dashboard</h2>
+        <h2 class="fw-bold mb-1">TaskFlow Dashboard</h2>
         <p class="text-muted mb-0">Welcome back! Here's your project overview.</p>
     </div>
 
